@@ -1,0 +1,48 @@
+Connecting to broker  192.168.5.233
+In wait loop
+MQTT connected
+in Main Loop
+socket abierto
+0 505 505
+{'Active_Power': 505.0, 'Company_Power': -4.0, 'Dialy_Energy': 21.29, 'Dialy_Energy_accumulated': 118.66, 'Inversor_Temp': 32.1, 'Inversor_Eff': 100.0, 'Solar_Power': 1008.0, 'PV1_Voltage': 376.3, 'PV1_Current': 2.71, 'PV_peak': 4.981, 'Battery_Status': 2.0, 'Battery_Status_charge': 498.0, 'Battery_Voltage': 438.9, 'Battery': 46.0, 'Battery_Temp': 36.6}
+Lectura hecha
+socket abierto
+0 505 505
+{'Active_Power': 505.0, 'Company_Power': 0.0, 'Dialy_Energy': 21.3, 'Dialy_Energy_accumulated': 118.67, 'Inversor_Temp': 32.1, 'Inversor_Eff': 100.0, 'Solar_Power': 1010.0, 'PV1_Voltage': 382.3, 'PV1_Current': 2.67, 'PV_peak': 4.981, 'Battery_Status': 2.0, 'Battery_Status_charge': 505.0, 'Battery_Voltage': 438.9, 'Battery': 46.0, 'Battery_Temp': 36.6}
+Lectura hecha
+socket abierto
+0 645 645
+{'Active_Power': 645.0, 'Company_Power': 11.0, 'Dialy_Energy': 21.3, 'Dialy_Energy_accumulated': 118.67, 'Inversor_Temp': 32.1, 'Inversor_Eff': 100.0, 'Solar_Power': 1005.0, 'PV1_Voltage': 376.6, 'PV1_Current': 2.7, 'PV_peak': 4.981, 'Battery_Status': 2.0, 'Battery_Status_charge': 497.0, 'Battery_Voltage': 438.9, 'Battery': 47.0, 'Battery_Temp': 36.6}
+Lectura hecha
+socket abierto
+0 558 558
+{'Active_Power': 558.0, 'Company_Power': 7.0, 'Dialy_Energy': 21.3, 'Dialy_Energy_accumulated': 118.67, 'Inversor_Temp': 32.1, 'Inversor_Eff': 100.0, 'Solar_Power': 1011.0, 'PV1_Voltage': 379.3, 'PV1_Current': 2.7, 'PV_peak': 4.981, 'Battery_Status': 2.0, 'Battery_Status_charge': 433.0, 'Battery_Voltage': 438.9, 'Battery': 47.0, 'Battery_Temp': 36.6}
+Lectura hecha
+socket abierto
+0 603 603
+{'Active_Power': 603.0, 'Company_Power': 22.0, 'Dialy_Energy': 21.3, 'Dialy_Energy_accumulated': 118.67, 'Inversor_Temp': 32.1, 'Inversor_Eff': 100.0, 'Solar_Power': 1010.0, 'PV1_Voltage': 379.3, 'PV1_Current': 2.7, 'PV_peak': 4.981, 'Battery_Status': 2.0, 'Battery_Status_charge': 435.0, 'Battery_Voltage': 438.9, 'Battery': 47.0, 'Battery_Temp': 36.6}
+Lectura hecha
+socket abierto
+0 94 94
+{'Active_Power': 94.0, 'Company_Power': 456.0, 'Dialy_Energy': 21.31, 'Dialy_Energy_accumulated': 118.68, 'Inversor_Temp': 32.1, 'Inversor_Eff': 100.0, 'Solar_Power': 875.0, 'PV1_Voltage': 345.6, 'PV1_Current': 2.69, 'PV_peak': 4.981, 'Battery_Status': 2.0, 'Battery_Status_charge': 377.0, 'Battery_Voltage': 438.9, 'Battery': 47.0, 'Battery_Temp': 36.6}
+Lectura hecha
+socket abierto
+0 591 591
+{'Active_Power': 591.0, 'Company_Power': 7.0, 'Dialy_Energy': 21.31, 'Dialy_Energy_accumulated': 118.68, 'Inversor_Temp': 32.1, 'Inversor_Eff': 100.0, 'Solar_Power': 1016.0, 'PV1_Voltage': 379.3, 'PV1_Current': 2.69, 'PV_peak': 4.981, 'Battery_Status': 2.0, 'Battery_Status_charge': 407.0, 'Battery_Voltage': 454.1, 'Battery': 47.0, 'Battery_Temp': 36.6}
+Lectura hecha
+socket abierto
+0 573 573
+{'Active_Power': 573.0, 'Company_Power': -6.0, 'Dialy_Energy': 21.31, 'Dialy_Energy_accumulated': 118.68, 'Inversor_Temp': 32.1, 'Inversor_Eff': 100.0, 'Solar_Power': 1006.0, 'PV1_Voltage': 379.3, 'PV1_Current': 2.69, 'PV_peak': 4.981, 'Battery_Status': 2.0, 'Battery_Status_charge': 440.0, 'Battery_Voltage': 438.9, 'Battery': 47.0, 'Battery_Temp': 36.6}
+Lectura hecha
+socket abierto
+0 597 597
+{'Active_Power': 597.0, 'Company_Power': 0.0, 'Dialy_Energy': 21.31, 'Dialy_Energy_accumulated': 118.68, 'Inversor_Temp': 32.1, 'Inversor_Eff': 100.0, 'Solar_Power': 1005.0, 'PV1_Voltage': 381.0, 'PV1_Current': 2.67, 'PV_peak': 4.981, 'Battery_Status': 2.0, 'Battery_Status_charge': 411.0, 'Battery_Voltage': 438.9, 'Battery': 47.0, 'Battery_Temp': 36.6}
+Lectura hecha
+socket abierto
+0 583 583
+{'Active_Power': 583.0, 'Company_Power': -42.0, 'Dialy_Energy': 21.32, 'Dialy_Energy_accumulated': 118.69, 'Inversor_Temp': 32.1, 'Inversor_Eff': 100.0, 'Solar_Power': 1002.0, 'PV1_Voltage': 376.3, 'PV1_Current': 2.69, 'PV_peak': 4.981, 'Battery_Status': 2.0, 'Battery_Status_charge': 425.0, 'Battery_Voltage': 438.9, 'Battery': 47.0, 'Battery_Temp': 36.5}
+Lectura hecha
+socket abierto
+0 574 574
+{'Active_Power': 574.0, 'Company_Power': -28.0, 'Dialy_Energy': 21.32, 'Dialy_Energy_accumulated': 118.69, 'Inversor_Temp': 32.0, 'Inversor_Eff': 100.0, 'Solar_Power': 1005.0, 'PV1_Voltage': 382.3, 'PV1_Current': 2.66, 'PV_peak': 4.981, 'Battery_Status': 2.0, 'Battery_Status_charge': 407.0, 'Battery_Voltage': 438.9, 'Battery': 47.0, 'Battery_Temp': 36.5}
+Lectura hecha

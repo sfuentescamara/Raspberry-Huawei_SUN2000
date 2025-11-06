@@ -1,0 +1,10 @@
+
+enceder
+IRsend {"Protocol":"COOLIX","Bits":24,"Data":"0xB2BF9C","DataLSB":"0x4DFD39","Repeat":0,"IRHVAC":{"Vendor":"COOLIX","Model":-1,"Power":"On","Mode":"Heat","Celsius":"On","Temp":27,"FanSpeed":"Auto","SwingV":"Off","SwingH":"Off","Quiet":"Off","Turbo":"Off","Econo":"Off","Light":"Off","Filter":"Off","Clean":"Off","Beep":"Off","Sleep":-1}}
+apagar
+IRsend {"Protocol":"COOLIX","Bits":24,"Data":"0xB27BE0","DataLSB":"0x4DDE07","Repeat":0,"IRHVAC":{"Vendor":"COOLIX","Model":-1,"Power":"Off","Mode":"Off","Celsius":"On","Temp":0.0,"FanSpeed":"UNKNOWN","SwingV":"Off","SwingH":"Off","Quiet":"Off","Turbo":"Off","Econo":"Off","Light":"Off","Filter":"Off","Clean":"Off","Beep":"Off","Sleep":-1}}
+
+
+msg.topic = "INSERT INTO `inversor` (`id`, `Active_Power`, `Company_Power`, `Solar_Power`, `Battery_Status_charge`, `Battery%`, `Inversor_Temp`, `Inversor_Eff`, `Battery_Temp`, `Battery_Status`, `timestamp`) VALUES (NULL, '" + msg.payload.Active_Power +"', '"+msg.payload.Company_Power+"', '"+msg.payload.Solar_Power+"', '"+msg.payload.Battery_Status_charge+"', '"+msg.payload.Battery+"', '"+msg.payload.Inversor_Temp+"', '"+msg.payload.Inversor_Eff+"', '"+msg.payload.Battery_Temp+"', '"+msg.payload.Battery_Status+"', NULL)";
+
+return msg;

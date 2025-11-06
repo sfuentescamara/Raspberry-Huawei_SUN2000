@@ -1,0 +1,7 @@
+# instalacion nodered
+docker run --name nodered -itd --restart=always --ip 172.17.0.2 -p 1880:1880 -v /docker/nodered/data:/data  nodered/node-red
+
+# docker grafana
+docker run   -d  --ip 172.17.0.3 -p 3000:3000   --name=grafana   --mount type=volume,source=grafana-lib,destination=/var/lib/grafana   --mount type=volume,source=grafana-conf,destination=/etc/grafana   --restart=unless-stopped   anberra/grafana-armv7
+# docker home-assitant
+sudo docker run --init --name="home-assistant" -itd --restart=always -e "TZ=Europe/Madrid" -v /docker/homeassistant/config:/config --net=host --device /dev/ttyAMA0 homeassistant/raspberrypi3-homeassistant:stable
